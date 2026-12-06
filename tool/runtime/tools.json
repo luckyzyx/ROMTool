@@ -1,0 +1,192 @@
+{
+  "schema": 1,
+  "note": "All external binaries. Resolved relative to tools/bin. sha256 verified by \"romtool tools verify\".",
+  "groups": {
+    "erofs": "cygwin1.dll in the same folder",
+    "e2fs": "cygwin1.dll in the same folder",
+    "android": "cygwin1.dll + cyg*.dll in the same folder",
+    "standalone": "no runtime deps"
+  },
+  "tools": {
+    "erofs-rs": {
+      "file": "standalone\\erofs-rs.exe",
+      "version": "0.1.0",
+      "source": "https://github.com/ahsanihlwn/erofs-rs",
+      "license": "MIT",
+      "note": "EROFS unpack/pack/inspect; emits fs_config+file_contexts",
+      "sha256": "2af4a2372d5ca53c9983240537cc014ad92e01dfb9b853c4f1fbc0dc894908bb",
+      "size": 3235328
+    },
+    "brotli": {
+      "file": "standalone\\brotli.exe",
+      "version": "1.2.1",
+      "source": "https://github.com/google/brotli/releases/tag/v1.2.1",
+      "license": "MIT",
+      "note": "dat/br 压缩解压",
+      "sha256": "3a4dc67822e9bd5182b31180f762f014540408adeb8a149939649b5af1c0408c",
+      "size": 881152
+    },
+    "busybox": {
+      "file": "standalone\\busybox.exe",
+      "version": "1.39.0-FRP-6354",
+      "source": "https://frippery.org/files/busybox/busybox64.exe",
+      "license": "GPL-2.0",
+      "note": "内建 shell 工具（sha256sum/du 等）",
+      "sha256": "95343c871869cc0ab57ecec26b2f9af0370eb9c954f7e5ddd017163e4e0d09a0",
+      "size": 707072
+    },
+    "7za": {
+      "file": "standalone\\7za.exe",
+      "version": "26.06",
+      "source": "https://github.com/ip7z/7zip/releases/tag/26.06",
+      "license": "LGPL-2.1",
+      "note": "压缩包读写（替代 Bandizip）",
+      "sha256": "5f891b035cc23fa7923c135cf22b6d97464c61858a96a374b9ce365ed2ffb566",
+      "size": 855040
+    },
+    "mkfs.erofs": {
+      "file": "erofs\\mkfs.erofs.exe",
+      "version": "1.6-affggh-230905",
+      "source": "https://github.com/affggh/erofs-utils_cygwin",
+      "license": "GPL-2.0+",
+      "note": "EROFS 重打包（--fs-config-file/--file-contexts）",
+      "sha256": "9d7f319e990307aa73493a7fc260d3c3d5308148ecaa196869e9d5f54b72e9e8",
+      "size": 1265062
+    },
+    "fsck.erofs": {
+      "file": "erofs\\fsck.erofs.exe",
+      "version": "1.6-affggh-230905",
+      "source": "https://github.com/affggh/erofs-utils_cygwin",
+      "license": "GPL-2.0+",
+      "note": "EROFS 校验",
+      "sha256": "2701ea892d378c396a9bb58be3e68bf8bf09e82dced0c86944eb0b7ef62af3ce",
+      "size": 509027
+    },
+    "dump.erofs": {
+      "file": "erofs\\dump.erofs.exe",
+      "version": "1.6-affggh-230905",
+      "source": "https://github.com/affggh/erofs-utils_cygwin",
+      "license": "GPL-2.0+",
+      "note": "EROFS 只读诊断",
+      "sha256": "267335e3df36f97f8ed91e0eacd694a60fd802a8aa886718522a57e166b19af3",
+      "size": 1240715
+    },
+    "extract.erofs": {
+      "file": "erofs\\extract.erofs.exe",
+      "version": "1.6-affggh-230905",
+      "source": "https://github.com/affggh/erofs-utils_cygwin",
+      "license": "GPL-2.0+",
+      "note": "EROFS 备用解包",
+      "sha256": "d771494c893385a1581bdf4751c8b75a6e4ebb6939e3abbe25e500345abfece0",
+      "size": 2290231
+    },
+    "mke2fs": {
+      "file": "e2fs\\mke2fs.exe",
+      "version": "1.46.6",
+      "source": "https://github.com/affggh/e2fsprogs_build",
+      "license": "GPL-2.0",
+      "note": "ext4 重打包",
+      "sha256": "a4a5e93babf716e05ef451bfca24dd571c86f3d22e4d4a4b9fb4627f7532b662",
+      "size": 697344
+    },
+    "e2fsdroid": {
+      "file": "e2fs\\e2fsdroid.exe",
+      "version": "1.46.6",
+      "source": "https://github.com/affggh/e2fsprogs_build",
+      "license": "Apache-2.0",
+      "note": "ext4 打包（-C/-S 元数据）",
+      "sha256": "78d0169476cea718d1c3d9e2f800907ce6df5e33182544377fd369e902bad5bc",
+      "size": 1338880
+    },
+    "debugfs": {
+      "file": "e2fs\\debugfs.exe",
+      "version": "1.46.6",
+      "source": "https://github.com/affggh/e2fsprogs_build",
+      "license": "GPL-2.0",
+      "note": "ext4 元数据/Xattr 读取（rdump/ea_list/ls -p）",
+      "sha256": "8ab4d9bf5c49135bb9556a206794ed42f80ce0a79e00dd3567414af86ab6a8db",
+      "size": 452608
+    },
+    "e2fsck": {
+      "file": "e2fs\\e2fsck.exe",
+      "version": "1.46.6",
+      "source": "https://github.com/affggh/e2fsprogs_build",
+      "license": "GPL-2.0",
+      "note": "ext4 校验",
+      "sha256": "56c73893102e38290d3702a7092c6ef9b6875f029467845bcce6484c44651c5e",
+      "size": 517632
+    },
+    "resize2fs": {
+      "file": "e2fs\\resize2fs.exe",
+      "version": "1.46.6",
+      "source": "https://github.com/affggh/e2fsprogs_build",
+      "license": "GPL-2.0",
+      "note": "调整 ext4 大小",
+      "sha256": "bc112244570e2d07bbadb29e54516d686260c7a4f0dfa5d327d6e737f4350535",
+      "size": 272896
+    },
+    "tune2fs": {
+      "file": "e2fs\\tune2fs.exe",
+      "version": "1.46.6",
+      "source": "https://github.com/affggh/e2fsprogs_build",
+      "license": "GPL-2.0",
+      "note": "读写 ext4 标签/特性",
+      "sha256": "9a4ebeb81add37364a666b9800c3d33f41b8f237b3bcc6ece3ed26ce8b92a9c7",
+      "size": 343552
+    },
+    "e2fstool": {
+      "file": "e2fs\\e2fstool.exe",
+      "version": "1.46.6",
+      "source": "https://github.com/affggh/e2fstool",
+      "license": "see upstream LICENSE",
+      "note": "ext4 解包并直出 fs_config/file_contexts",
+      "sha256": "0ec357b03ec97f9635954667b3a47a13fe2d2b36bdf239c7b92104d0a70eb699",
+      "size": 574464
+    },
+    "ext2simg": {
+      "file": "e2fs\\ext2simg.exe",
+      "version": "1.46.6",
+      "source": "https://github.com/affggh/e2fsprogs_build",
+      "license": "Apache-2.0",
+      "note": "ext4 -> sparse",
+      "sha256": "e5298a9f2433499cb5ca691039cc87343643c3a7f4e18fa45d41c9f720cde0ae",
+      "size": 489472
+    },
+    "simg2img": {
+      "file": "android\\simg2img.exe",
+      "version": "aosp-legacy-cygwin64",
+      "source": "AOSP system/core/libsparse",
+      "license": "Apache-2.0",
+      "note": "sparse -> raw",
+      "sha256": "2c3cefd0e514ff751c4f63e66049deb3a15c01a80ce07b3f69fa68f5e3017587",
+      "size": 311808
+    },
+    "img2simg": {
+      "file": "android\\img2simg.exe",
+      "version": "aosp-legacy-cygwin64",
+      "source": "AOSP system/core/libsparse",
+      "license": "Apache-2.0",
+      "note": "raw -> sparse",
+      "sha256": "e86d834028e36944fd5b2d255495b560508aa9bebaea3e8bdd93dc26198b501c",
+      "size": 312832
+    },
+    "lpmake": {
+      "file": "android\\lpmake.exe",
+      "version": "aosp-legacy-cygwin64",
+      "source": "AOSP system/core/fs_mgr/liblp",
+      "license": "Apache-2.0",
+      "note": "合成 super.img",
+      "sha256": "0517fdcd4689534a5fd670ff4d89ab6be2c41d1f6f7bae694c5629e0f0225581",
+      "size": 1615872
+    },
+    "lpunpack": {
+      "file": "android\\lpunpack.exe",
+      "version": "aosp-legacy-cygwin64",
+      "source": "AOSP system/core/fs_mgr/liblp",
+      "license": "Apache-2.0",
+      "note": "拆分 super.img",
+      "sha256": "cd873c9b42ac63bd91d8be9b587747a8245c34eccdccfa17be20f3c7bde0231a",
+      "size": 1312768
+    }
+  }
+}

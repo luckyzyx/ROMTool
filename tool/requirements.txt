@@ -1,0 +1,11 @@
+# runtime dependencies of romtool (installed into .venv)
+protobuf>=6.32
+zstandard>=0.23
+zstd>=1.5
+brotli>=1.1
+bsdiff4>=1.4.4
+httpx>=0.27
+enlighten>=1.12
+# payload.bin extraction: upstream 0.4.0 is not on PyPI, the source is vendored
+# (5ec1cff/payload-dumper, see tools/py/payload-dumper/COMMIT)
+./tools/py/payload-dumper

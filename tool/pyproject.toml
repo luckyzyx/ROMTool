@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "romtool"
+version = "0.1.0"
+description = "Android ROM unpack/repack toolkit"
+requires-python = ">=3.12"
+dependencies = [
+  "protobuf>=6.32",
+  "zstandard>=0.23",
+  "brotli>=1.1",
+  "bsdiff4>=1.4.4",
+  "httpx>=0.27",
+  "enlighten>=1.12",
+]
+
+[project.scripts]
+romtool = "romtool.cli:main"
+
+[tool.setuptools]
+packages = ["romtool", "romtool.backends"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

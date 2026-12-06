@@ -1,0 +1,18 @@
+# python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# 外部工具的崩溃残留（cygwin 程序出错时会掉 .stackdump）
+*.stackdump
+
+# 数据不进仓库：ROM 包与解包工程
+roms/
+*.zip
+*.7z
+*.img
+payload.bin

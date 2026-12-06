@@ -1,0 +1,17 @@
+repository: https://github.com/LineageOS/android_system_tools_mkbootimg
+branch    : lineage-23.0
+commit    : 808ecd09666ffe0ff5800f02af693abce56eb395
+committed : 2025-03-03T00:22:29Z
+license   : Apache-2.0
+fetched   : 2026-12-07 via https://raw.githubusercontent.com/LineageOS/android_system_tools_mkbootimg/lineage-23.0/<path>
+
+git blob shas (sha1 of 'blob <size>\\0' + content, as returned by the GitHub contents API):
+
+mkbootimg.py                  26667  ec2958179691a434df917cd1b6f196edaa80e31d
+unpack_bootimg.py             23223  a3f1a508796b5af54216397b05637f1f5e692a3d
+repack_bootimg.py             14502  a322a6829fae68f590bfa7ad1ded5934fb3bdc20
+gki/generate_gki_certificate.py  2991  739c61b04a9dbd95cafa5196533e3a472c31f2d9
+
+Files are unmodified. mkbootimg.py imports gki.generate_gki_certificate, so gki/
+ships too; repack_bootimg.py is kept for reference only (dnatool/backends/boot.py
+drives mkbootimg directly and never shells out to it).
