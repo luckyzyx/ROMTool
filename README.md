@@ -223,6 +223,9 @@ payload 子进程参数、工具自检、LP metadata 解析等。
 - `busybox`：通用小程序集，当前没有调用点。
 
 ## 第三方组件
+
+逐个组件的版本、许可证与上游地址见 **[NOTICE.md](NOTICE.md)**；下面是概览。
+
 - `tool\runtime\bin\`：20 个外部二进制（erofs-utils 的 cygwin 构建、e2fsprogs、lpunpack /
   lpmake、7-Zip、busybox、brotli 等），版本、来源、许可与 sha256 全在
   `tool\runtime\tools.json`；许可分布大致是 Apache-2.0 ×6、GPL-2.0 ×6、GPL-2.0+ ×4、
